@@ -1,0 +1,18 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "llm-cost-calculator"
+version = "0.1.0"
+description = "Estimate LLM costs from gateway usage logs with a price table you own. Zero dependencies."
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+authors = [{ name = "S M Nazmuz Sakib" }]
+
+[project.scripts]
+llm-cost = "llm_cost.cli:main"
+
+[tool.setuptools]
+packages = ["llm_cost"]
